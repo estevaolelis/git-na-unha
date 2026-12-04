@@ -1,4 +1,4 @@
-# meu-git
+# Git Na Unha
 
 Implementação de partes do Git em Rust, para estudo.
 Baseado no projeto inicial do CodeCrafters e no vídeo do Jon Gjengset.
